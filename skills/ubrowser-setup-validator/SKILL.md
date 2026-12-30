@@ -13,28 +13,30 @@ Set up or verify the upstream [Lulzx/ubrowser](https://github.com/Lulzx/ubrowser
 
 ## Route the request
 
-- For a read-only diagnosis, inspect the runtime and run the validator without installation flags.
+- For read-only inspection, examine the manifest, lockfile and source as text. Do not run the validator. Report what you inspected and what remains untested.
+- For validation, confirm permission to execute code from the selected checkout. Even without `--install` or `--probe`, the validator attempts to import Playwright from that checkout. A revision mismatch does not prevent this step.
 - For installation or repair, read [references/setup.md](references/setup.md) and confirm that the user authorized the download and destination before running an install command.
 - Before enabling persistent sessions, authenticated browsing, or work on sensitive sites, read [references/security.md](references/security.md).
 
-## Validate first
+## Validate with permission
 
-Run from this skill directory:
+For an approved local check, run from this skill directory:
 
 ```bash
-node scripts/install-and-validate.mjs --runtime <path-to-runtime> --probe --json
+node scripts/install-and-validate.mjs --runtime <path-to-runtime> --json
 ```
 
-The validator checks the pinned upstream revision, Node version, package and lock files, compiled server entry point, declared tool surface, optional Chromium availability, and an MCP initialize/tools-list handshake. Treat `READY` as evidence only for the checks actually run.
+This checks the upstream revision, Node version, package and lock files, compiled entry point and Chromium availability. Treat `READY` as evidence only for the checks actually run.
 
-With authorization to contact one target, add `--smoke-url https://example.com` to verify a real navigation. Use only a harmless HTTPS page the user is authorized to access.
+- Add `--probe` only with permission to start the MCP server and check initialization and its tool list.
+- Add `--smoke-url` only with `--probe` and explicit permission to navigate to the specified harmless HTTPS page. See [setup](references/setup.md) for the command options.
 
 ## Install or repair
 
-Installation writes files and downloads dependencies. Use it only when the user has authorized those effects:
+Installation downloads dependencies, writes files, builds the server and runs validation. Confirm authorization for these effects, including code execution, before running:
 
 ```bash
-node scripts/install-and-validate.mjs --runtime <empty-destination> --install --accept-downloads --probe --json
+node scripts/install-and-validate.mjs --runtime <empty-destination> --install --accept-downloads --json
 ```
 
 Add `--install-browser` to download Playwright Chromium and require its executable to be present. Do not overwrite a non-empty destination or silently update an existing runtime.

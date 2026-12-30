@@ -6,37 +6,37 @@
 - Node.js 18 or newer.
 - Network access to GitHub and the npm registry for installation.
 - Additional network access to Playwright's browser download host when Chromium is requested.
-- Write permission to an empty destination chosen by the user.
+- For installation only, write permission to an empty destination chosen by the user.
 
-## Read-only validation
+## Inspect or validate an existing checkout
 
-Use this when a uBrowser checkout already exists:
+For a read-only review, inspect files as text and stop there. The validator can load Playwright code from the checkout even if the revision check fails. Only run it with permission to execute that code:
 
 ```bash
-node scripts/install-and-validate.mjs --runtime <existing-path> --probe --json
+node scripts/install-and-validate.mjs --runtime <existing-path> --json
 ```
 
 Add `--require-browser` to fail unless the locally installed Playwright package points to an existing Chromium executable.
 
-With permission to contact one harmless target, add `--smoke-url https://example.com` to verify that Chromium can navigate and return a compact snapshot.
+The basic check does not test the MCP handshake. With permission to start the server, add `--probe` to check initialization and the tool list. Only if the user also authorizes browser navigation, add `--smoke-url <approved-https-url>` to that probe. Do not use a personal profile for testing; see [security guidance](security.md).
 
 ## Clean installation
 
-The installer refuses a non-empty destination. It clones the official repository, checks out the pinned revision, installs exact locked dependencies, and builds the server:
+Confirm permission for downloads, writes and code execution. The installer requires an empty destination. It clones the repository, checks out the pinned revision, installs locked dependencies, builds the server and runs validation:
 
 ```bash
-node scripts/install-and-validate.mjs --runtime <empty-path> --install --accept-downloads --probe --json
+node scripts/install-and-validate.mjs --runtime <empty-path> --install --accept-downloads --json
 ```
 
 To download Chromium as part of the same authorized operation:
 
 ```bash
-node scripts/install-and-validate.mjs --runtime <empty-path> --install --install-browser --accept-downloads --probe --json
+node scripts/install-and-validate.mjs --runtime <empty-path> --install --install-browser --accept-downloads --json
 ```
 
 ## MCP configuration
 
-Configure a local stdio MCP server with:
+Only change client configuration with permission. The client can start the server using these settings:
 
 - command: `node`
 - first argument: the absolute path to `<runtime>/build/index.js`
