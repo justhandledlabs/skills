@@ -1,7 +1,7 @@
 {
   "name": "readme-generator-free",
-  "version": "1.0.0",
-  "description": "Generate polished README files from project code.",
+  "version": "1.0.1",
+  "description": "Draft README instructions from repository evidence without claiming unverified builds or badges.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"

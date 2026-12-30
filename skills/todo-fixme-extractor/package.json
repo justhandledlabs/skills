@@ -1,0 +1,11 @@
+{
+  "name": "todo-fixme-extractor",
+  "version": "1.0.1",
+  "private": true,
+  "dependencies": {
+    "@babel/parser": "8.1.2"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "git-commit-writer-free",
-  "version": "1.0.0",
-  "description": "Generate conventional commit messages from staged git changes.",
+  "version": "1.0.1",
+  "description": "Draft a commit message from staged changes only. Never stage or commit.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"

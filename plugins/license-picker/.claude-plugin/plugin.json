@@ -1,7 +1,7 @@
 {
   "name": "license-picker",
-  "version": "1.0.0",
-  "description": "Generate a LICENSE file for your repo from a chosen license, name, and year.",
+  "version": "1.0.1",
+  "description": "Preview a user-selected license template. Some templates are abbreviated notices, not full licenses.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"

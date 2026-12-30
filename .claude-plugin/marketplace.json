@@ -19,8 +19,8 @@
     {
       "name": "license-picker",
       "source": "./plugins/license-picker",
-      "version": "1.0.0",
-      "description": "Generate a LICENSE file for your repo from a chosen license, name, and year.",
+      "version": "1.0.1",
+      "description": "Preview a user-selected license template. Some templates are abbreviated notices, not full licenses.",
       "author": {
         "name": "JustHandled Labs"
       }
@@ -28,8 +28,8 @@
     {
       "name": "markdown-table-formatter",
       "source": "./plugins/markdown-table-formatter",
-      "version": "1.0.0",
-      "description": "Align messy Markdown tables and normalize their columns, or build a table from CSV.",
+      "version": "1.0.1",
+      "description": "Preview simple outer-pipe Markdown tables or convert rectangular CSV/TSV. Check the result before writing.",
       "author": {
         "name": "JustHandled Labs"
       }
@@ -37,8 +37,8 @@
     {
       "name": "robots-sitemap-validator",
       "source": "./plugins/robots-sitemap-validator",
-      "version": "1.0.0",
-      "description": "Check robots.txt and sitemap.xml for crawl-blocking mistakes.",
+      "version": "1.0.3",
+      "description": "Check local robots.txt and sitemap files for crawl issues and unexamined references. No live fetching.",
       "author": {
         "name": "JustHandled Labs"
       }
@@ -46,8 +46,8 @@
     {
       "name": "todo-fixme-extractor",
       "source": "./plugins/todo-fixme-extractor",
-      "version": "1.0.0",
-      "description": "List every TODO, FIXME, HACK, XXX, and BUG comment in your code with file and line.",
+      "version": "1.0.1",
+      "description": "Inventory markers in supported comments. Requires Python 3.11+; non-Python languages need additional parsers. Reports incomplete coverage.",
       "author": {
         "name": "JustHandled Labs"
       }
@@ -55,8 +55,8 @@
     {
       "name": "env-doctor-free",
       "source": "./plugins/env-doctor-free",
-      "version": "1.3.0",
-      "description": "Diagnose local startup issues with secret-safe env checks and non-destructive port inspection.",
+      "version": "1.3.1",
+      "description": "Diagnose startup issues without changing the environment or exposing secret values.",
       "author": {
         "name": "JustHandled Labs"
       }
@@ -64,8 +64,8 @@
     {
       "name": "git-commit-writer-free",
       "source": "./plugins/git-commit-writer-free",
-      "version": "1.0.0",
-      "description": "Generate conventional commit messages from staged git changes.",
+      "version": "1.0.1",
+      "description": "Draft a commit message from staged changes only. Never stage or commit.",
       "author": {
         "name": "JustHandled Labs"
       }
@@ -100,8 +100,8 @@
     {
       "name": "readme-generator-free",
       "source": "./plugins/readme-generator-free",
-      "version": "1.0.0",
-      "description": "Generate polished README files from project code.",
+      "version": "1.0.1",
+      "description": "Draft README instructions from repository evidence without claiming unverified builds or badges.",
       "author": {
         "name": "JustHandled Labs"
       }

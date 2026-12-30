@@ -1,7 +1,7 @@
 {
   "name": "markdown-table-formatter",
-  "version": "1.0.0",
-  "description": "Align messy Markdown tables and normalize their columns, or build a table from CSV.",
+  "version": "1.0.1",
+  "description": "Preview simple outer-pipe Markdown tables or convert rectangular CSV/TSV. Check the result before writing.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"
