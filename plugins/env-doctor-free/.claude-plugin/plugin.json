@@ -1,7 +1,7 @@
 {
   "name": "env-doctor-free",
-  "version": "1.3.0",
-  "description": "Diagnose local startup issues with secret-safe env checks and non-destructive port inspection.",
+  "version": "1.3.1",
+  "description": "Diagnose startup issues without changing the environment or exposing secret values.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"

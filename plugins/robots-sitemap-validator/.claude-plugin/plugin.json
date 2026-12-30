@@ -1,7 +1,7 @@
 {
   "name": "robots-sitemap-validator",
-  "version": "1.0.0",
-  "description": "Check robots.txt and sitemap.xml for crawl-blocking mistakes.",
+  "version": "1.0.3",
+  "description": "Check local robots.txt and sitemap files for crawl issues and unexamined references. No live fetching.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"

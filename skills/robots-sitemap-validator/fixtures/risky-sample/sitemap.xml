@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/relative-path</loc></url>
+  <url><loc>http://example.com/plain</loc></url>
+  <url><loc>https://example.com/secure</loc></url>
+</urlset>

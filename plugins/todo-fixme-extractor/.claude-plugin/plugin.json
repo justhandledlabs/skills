@@ -1,7 +1,7 @@
 {
   "name": "todo-fixme-extractor",
-  "version": "1.0.0",
-  "description": "List every TODO, FIXME, HACK, XXX, and BUG comment in your code with file and line.",
+  "version": "1.0.1",
+  "description": "Inventory markers in supported comments. Requires Python 3.11+; non-Python languages need additional parsers. Reports incomplete coverage.",
   "author": {
     "name": "JustHandled Labs",
     "url": "https://justhandledlabs.com"
