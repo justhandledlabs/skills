@@ -16,7 +16,7 @@ Save one UTF-8 JSON object. Do not include credentials, tokens, cookies, client 
   },
   "listing": {
     "description": "Example App finds approved project records and prepares cited summaries.",
-    "capabilities": ["Find project records", "Summarize approved records", "Cite source records"],
+    "capabilities": ["Find project records", "Summarize approved records", "Cite source records", "Compare project revisions"],
     "example_prompts": [
       "@Example App, find the latest approved project brief.",
       "@Example App, summarize the approved decisions for this project.",

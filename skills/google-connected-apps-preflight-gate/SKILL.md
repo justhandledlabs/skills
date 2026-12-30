@@ -23,6 +23,8 @@ python scripts/google_connected_apps_preflight.py app.json --live --json-output 
 5. Return the headline exactly as `Ready`, `Fix N items`, or `Verify N items`. Preserve every finding's status, exact fix, evidence, and source link.
 6. Give the user the generated Connected Console checklist. Order endpoint and verification blockers before OAuth, tools, and listing polish.
 
+**Manual listing check, even after a PASS:** Report this separately from the automated result. Keep the category defaults and count at least three distinct, high-value tasks beyond them. Ignore repeats and spacing variations. Remove numbered prefixes from capabilities and prompts, and do not wrap prompts in quotation marks. See [GCA-09 and GCA-12](references/google-rules.md).
+
 ## Result rules
 
 - `PASS` means the supplied or publicly observable evidence satisfies the automated check.

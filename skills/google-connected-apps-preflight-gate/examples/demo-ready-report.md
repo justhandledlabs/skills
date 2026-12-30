@@ -1,5 +1,7 @@
 # Google Connected Apps Pre-flight Gate
 
+> **Example output, not a submission-ready listing.** The checker counted “Find approved records” even though it is a category default in this example. Only two additional tasks remain. [Google requires at least three beyond the defaults](https://developers.google.com/connected-apps/gpc/prerequisites). The original automated result follows.
+
 **Result: Ready**
 
 Pass: 12 | Fail: 0 | Can't verify: 0
